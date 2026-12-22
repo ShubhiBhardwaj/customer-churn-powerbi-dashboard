@@ -1,0 +1,43 @@
+# Customer Churn Analysis Dashboard (Power BI)
+
+An interactive Power BI dashboard that profiles 10,000 bank customers and shows where churn is concentrated. This is the **descriptive** stage of a larger project; diagnostic and predictive stages are planned (see [Next steps](#next-steps)).
+
+![Customer Churn Analysis dashboard](images/dashboard.png)
+
+## Business question
+The bank's churn rate is above its 15% target. **Which customer segments are leaving, and where should we look first?**
+
+## Data
+- Public bank customer churn dataset: 10,000 customers in France, Germany and Spain
+- Fields include age, gender, country, credit score, account balance, number of products, credit card ownership, active membership and whether the customer churned
+
+## What I built
+| Step | Details |
+|---|---|
+| Cleaning (Power Query) | Cleaned and shaped the raw customer data |
+| Binning | Grouped customers into age groups, credit-score bands and account-balance bands |
+| DAX measures | Customer count, churned customers, churn rate, and a 15% target |
+| Visuals | Target gauge, churn slicer, donut charts by segment, combo charts pairing customer volume with churn rate |
+
+## Key findings
+- **Overall churn is 20.37%**, about 5 points above the 15% target.
+- **Age is the clearest divide.** Churn is about 12% for ages 31–40 (the largest group) but rises to about 56% for ages 51–60.
+- **Credit score barely matters.** Churn stays near 20% across every credit-score band above 400. The ≤400 band shows very high churn but holds very few customers.
+- **Balance shows a pattern worth checking.** Customers with a zero balance churn less than those holding $100K–200K, the largest balance group.
+- **Customer mix:** France holds about half the customers (Germany and Spain about a quarter each); almost all customers hold 1 or 2 products; about half are inactive members.
+
+## Limitations
+- Descriptive only: the charts show where churn is high, not why.
+- Some bands (credit score ≤400, balance $1K–10K, ages 81+) contain very few customers, so their churn rates are unreliable.
+
+## Next steps
+1. **Diagnostic:** cross segments (age × active membership, age × country, products held) to explain *why* older customers churn.
+2. **Predictive:** a logistic regression in Python to score each customer's churn risk.
+3. **Action:** turn the findings into a short retention brief with target segments.
+
+## Files
+- `Customer_Churn_Analysis.pbix`: the Power BI file (open in Power BI Desktop)
+- `images/dashboard.png`: dashboard screenshot
+
+## Tools
+Power BI Desktop · Power Query · DAX
