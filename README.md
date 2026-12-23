@@ -41,15 +41,10 @@ Notebook: [`notebooks/01_churn_diagnostic.ipynb`](notebooks/01_churn_diagnostic.
 - Descriptive only: the charts show where churn is high, not why.
 - Some bands (credit score ≤400, balance $1K–10K, ages 81+) contain very few customers, so their churn rates are unreliable.
 
-## Next steps
-1. ~~**Diagnostic:**~~ done (see above).
-2. **Predictive:** a logistic regression in Python to score each customer's churn risk.
-3. **Action:** turn the findings into a short retention brief with target segments.
-
 ## Files
 - `Customer_Churn_Analysis.pbix`: the Power BI file (open in Power BI Desktop)
-- `notebooks/01_churn_diagnostic.ipynb`: diagnostic analysis (place `Bank Customer Churn Prediction.csv` in the same folder to re-run)
+- `notebooks/01_churn_diagnostic.ipynb`: diagnostic analysis
 - `images/dashboard.png`: dashboard screenshot
 
 ## Tools
-Power BI Desktop · Power Query · DAX · Python (pandas, seaborn, SciPy)
+Power BI Desktop · Power Query · Python (pandas, seaborn, SciPy)
