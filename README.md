@@ -8,7 +8,7 @@ An interactive Power BI dashboard that profiles 10,000 bank customers and shows 
 The bank's churn rate is above its 15% target. **Which customer segments are leaving, and where should we look first?**
 
 ## Data
-- Public bank customer churn dataset: 10,000 customers in France, Germany and Spain
+- Source: [Predicting Churn for Bank Customers](https://www.kaggle.com/adammaus/predicting-churn-for-bank-customers) (Kaggle), a public dataset of 10,000 customers of a European bank in France, Germany and Spain; column names were cleaned and the row-number and surname columns dropped for this project
 - Fields include age, gender, country, credit score, account balance, number of products, credit card ownership, active membership and whether the customer churned
 
 ## What I built
